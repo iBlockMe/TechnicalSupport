@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Support for the BlockMe app on iPhone. Account help, play, purchases, and how to reach us.">
+<title>BlockMe Support</title>
+<style>
+  body {
+    margin: 0;
+    background: #eef6f0;
+    color: #14301f;
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  header, main, footer { max-width: 640px; margin: 0 auto; padding: 0 20px; }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-top: 28px;
+    padding-bottom: 8px;
+  }
+  .mark {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    padding: 12px;
+    background: #0f6b2f;
+    flex: none;
+  }
+  .mark i { display: block; border-radius: 5px; }
+  .mark i:nth-child(1) { background: #f472b6; }
+  .mark i:nth-child(2) { background: #22c55e; }
+  .mark i:nth-child(3) { background: #facc15; }
+  .mark i:nth-child(4) { background: #06b6d4; }
+  header p { margin: 0; }
+  .name { font-size: 20px; font-weight: 650; letter-spacing: -0.02em; }
+  .sub { color: #5d7566; font-size: 14px; margin-top: 2px; }
+  h1 {
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    font-weight: 650;
+    margin: 28px 0 10px;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #5d7566;
+    margin: 36px 0 8px;
+  }
+  a { color: #0f6b2f; }
+  .mail {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 10px 14px;
+    background: #fff;
+    border: 1px solid #cfe0d4;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  article {
+    background: #fff;
+    border: 1px solid #d7e6db;
+    border-radius: 12px;
+    padding: 4px 18px 8px;
+    margin-top: 8px;
+  }
+  details { border-top: 1px solid #e7f0ea; }
+  details:first-child { border-top: 0; }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    padding: 14px 0;
+    list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary:before { content: "+"; float: right; color: #7d9486; font-weight: 500; }
+  details[open] summary:before { content: "–"; }
+  details p { margin: 0 0 14px; color: #2f4a3a; }
+  footer {
+    padding-top: 28px;
+    padding-bottom: 40px;
+    color: #5d7566;
+    font-size: 14px;
+  }
+  footer nav a { margin-right: 16px; }
+  footer p { margin: 14px 0 0; }
+</style>
+</head>
+<body>
+<header>
+  <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <div>
+    <p class="name">BlockMe</p>
+    <p class="sub">Support for the iPhone app</p>
+  </div>
+</header>
+<main>
+  <h1>How to reach us</h1>
+  <p>Write to the address below if you cannot sign in, a board or room will not load, a purchase did not show up, or you want your account deleted. Put your in-app nickname in the message, and say what you already tried.</p>
+  <p><a class="mail" href="mailto:blockme.support@gmail.com">blockme.support@gmail.com</a></p>
+  <p>We reply by email. If you do not see a reply after a few days, check the spam folder.</p>
+
+  <h2>Account</h2>
+  <article>
+    <details>
+      <summary>I cannot sign in</summary>
+      <p>Use the same method you registered with, such as Apple or email. If the password or the Apple sign-in fails, reset it with that provider first. If you still cannot get in, email us and include the nickname on the account and the sign-in method you used.</p>
+    </details>
+    <details>
+      <summary>I want to delete my account</summary>
+      <p>If the app shows a delete option in account settings, use that. You can also email blockme.support@gmail.com and ask for the account to be deleted. We may ask you to confirm that you own it. Some records are kept where the law requires it, for example for fraud checks or a legal claim. The <a href="https://iblockme.github.io/MetPrivacy/policy.html">Privacy Policy</a> describes what is removed and what can remain.</p>
+    </details>
+    <details>
+      <summary>Someone under 18 is using BlockMe</summary>
+      <p>BlockMe is only for people who are 18 or older. Email us with the nickname and, if you have it, when you saw the account. We will restrict it and remove the personal information, except where the law tells us to keep a record.</p>
+    </details>
+  </article>
+
+  <h2>Play</h2>
+  <article>
+    <details>
+      <summary>The board froze or a piece will not drop</summary>
+      <p>Quit BlockMe completely and open it again. If you were in a live room or a party room, leave the room and join it once more. If the board still will not move, email us the nickname, the time, and whether you were playing alone or in a room. A screenshot of the board helps.</p>
+    </details>
+    <details>
+      <summary>I cannot join a live room or a party room</summary>
+      <p>Check that the phone is online, then leave the room list and open it again. If a room is full or has ended, pick another one. If you still cannot enter, email us the room name or the host nickname, the time, and what the screen showed.</p>
+    </details>
+    <details>
+      <summary>My score looks wrong</summary>
+      <p>A score is counted from the board you just played. If a clear did not count, or a shared room shows a different number, email us the nickname, the time, and a screenshot of the score. Do not send a made-up score as if it were a real result.</p>
+    </details>
+  </article>
+
+  <h2>Purchases</h2>
+  <article>
+    <details>
+      <summary>I paid and nothing arrived</summary>
+      <p>Quit BlockMe completely and open it again while you are online. Purchases made in the app are billed by Apple, not by us, so we do not see your card number. If the item is still missing, email us the date of the charge and the amount. A screenshot of the Apple receipt helps.</p>
+    </details>
+    <details>
+      <summary>I want a refund or to cancel a subscription</summary>
+      <p>Refunds for charges made through the App Store are handled by Apple. On your iPhone, open reportaproblem.apple.com while signed in with the same Apple ID, or go to Settings, tap your name, then Subscriptions, and cancel there. Canceling stops the next renewal. The time you already paid for continues until it ends.</p>
+    </details>
+  </article>
+
+  <h2>Safety</h2>
+  <article>
+    <details>
+      <summary>I want to report a person, a message, or a room</summary>
+      <p>Use the report button on the profile, in the conversation, in a live room, or in a party room. For something you cannot report inside the app, email us the other person’s nickname, the time, and what happened. Do not send illegal material to us. If you believe a minor is involved, say that in the first line of the email.</p>
+    </details>
+    <details>
+      <summary>Privacy questions</summary>
+      <p>Read the <a href="https://iblockme.github.io/MetPrivacy/policy.html">Privacy Policy</a> for what the app collects and how to ask for a copy or a correction. Those requests use the same email address. The rules for using BlockMe are in the <a href="https://iblockme.github.io/UserAgreement/agreement.html">Terms of Service</a>.</p>
+    </details>
+  </article>
+</main>
+<footer>
+  <nav>
+    <a href="https://iblockme.github.io/MetPrivacy/policy.html">Privacy Policy</a>
+    <a href="https://iblockme.github.io/UserAgreement/agreement.html">Terms of Service</a>
+  </nav>
+  <p>© 2026 BlockMe</p>
+</footer>
+</body>
+</html>
